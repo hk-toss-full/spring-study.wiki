@@ -149,3 +149,9 @@ SQL 문과 Java 코드 연계하는 방식(MyBatis) X
     - JPA에 의해 자동으로 SQL 만들어짐 → DB의 특성(index, join 등) 이해하고 DB에 맞는 SQL을 직접 튜닝해서 만들면 성능 뛰어날 수 있음 
     <br />But, 자동화된 SQL 문으로 데이터 조회 성능 떨어질 가능성 O
     - 일반적인 간단한 CRUD에는 큰 문제 X 데이터 ↑, 테이블 간 Join ↑ → 어떻게 튜닝하는 가로 인한 성능 차이 O
+
+<hr />
+
+## 사용하는 기업
+
+<img width="1135" alt="스크린샷 2024-10-17 오전 3 41 31" src="https://github.com/user-attachments/assets/eb9196d8-d250-4622-9f07-2d0d1def753a">
