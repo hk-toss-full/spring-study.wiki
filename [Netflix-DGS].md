@@ -83,10 +83,10 @@ interface Query
 1. **GraphQL**:
 - Facebook에서 개발한 쿼리 언어로, 클라이언트가 원하는 데이터의 구조를 요청할 수 있게 해줌.
 - REST API보다 더 유연하게 데이터를 가져올 수 있으며, 단일 엔드포인트를 통해 여러 자원에 접근할 수 있음.
-1. **HATEOAS (Hypermedia as the Engine of Application State)**:
+2. **HATEOAS (Hypermedia as the Engine of Application State)**:
 - RESTful API의 원칙 중 하나로, 클라이언트가 서버의 응답에서 가능한 다음 행동을 포함한 링크를 통해 애플리케이션 상태를 탐색할 수 있도록 함.
 - API 사용자가 어떤 작업을 수행할 수 있는지 명확히 알 수 있도록 도움.
-1. **Netflix DGS (Domain Graph Service)**:
+3. **Netflix DGS (Domain Graph Service)**:
 - Netflix에서 개발한 GraphQL 서버 프레임워크로, 스프링 프레임워크와 통합되어 쉽게 GraphQL API를 구축할 수 있게 해줌.
 - 특히 Netflix의 마이크로서비스 아키텍처에 최적화되어 있으며, 효율적인 데이터 페칭과 성능을 지원.
 
