@@ -28,6 +28,7 @@
 - 의존성 추가: `implementation 'org.springframework.boot:spring-boot-starter-validation'`
 
 <hr />
+Spring Validation을 위한 주요 어노테이션
 
 ![스크린샷 2024-10-17 181630](https://github.com/user-attachments/assets/496d44d7-345a-4b63-9695-1ba0dee9b01c)
 
