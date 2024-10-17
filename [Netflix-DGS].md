@@ -39,8 +39,9 @@ interface Query
     
     ```
     
+<img width="1051" alt="스크린샷 2024-10-17 오후 8 32 37" src="https://github.com/user-attachments/assets/3f73d138-9f0e-4a33-bac8-3df1a898baab">
 
-![스크린샷 2024-10-17 오후 8.32.37.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/c69e7812-67ba-4a32-9858-f1c4d56bc2a1/53000bed-0720-4bfc-a9c2-97ad662039b0/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2024-10-17_%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE_8.32.37.png)
+
 
 ### 
 
@@ -76,7 +77,7 @@ interface Query
 - **헬스케어**: 환자 데이터와 치료 관계 분석.
 - **금융 서비스**: 거래 및 관계 분석으로 사기 방지.
 
-**[세가지 정리]**
+***[세가지 정리]***
 
 1. **GraphQL**:
 - Facebook에서 개발한 쿼리 언어로, 클라이언트가 원하는 데이터의 구조를 요청할 수 있게 해줌.
