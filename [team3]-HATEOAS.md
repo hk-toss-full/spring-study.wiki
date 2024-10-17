@@ -1,4 +1,4 @@
-# HATEOAS
+# HATEOAS(헤이티오스)
 
 코드 : spring-study > team3 > demo  
 
