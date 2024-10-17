@@ -41,6 +41,7 @@ interface Query
     
 <img width="1051" alt="스크린샷 2024-10-17 오후 8 32 37" src="https://github.com/user-attachments/assets/3f73d138-9f0e-4a33-bac8-3df1a898baab">
 
+----
 
 
 ### 
