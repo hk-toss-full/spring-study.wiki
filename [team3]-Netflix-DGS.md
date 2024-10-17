@@ -92,6 +92,8 @@ interface Query
 - Netflix에서 개발한 GraphQL 서버 프레임워크로, 스프링 프레임워크와 통합되어 쉽게 GraphQL API를 구축할 수 있게 해줌.
 - 특히 Netflix의 마이크로서비스 아키텍처에 최적화되어 있으며, 효율적인 데이터 페칭과 성능을 지원.
 
+----
+
 ### 요약
 
 - **GraphQL**은 데이터 쿼리 언어,
