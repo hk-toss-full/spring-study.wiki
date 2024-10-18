@@ -1,6 +1,6 @@
 # HATEOAS(헤이티오스)
  
-- Hypermedia As The Engine Of Application State
+- Hypermedia As The Engine Of Application State - REST API 설계 개념 중 하나
 - 클라이언트가 서버에서 제공하는 **하이퍼링크를 통해 리소스 간의 관계를 탐색**하고, 애플리케이션의 상태를 전이하도록 돕는 방식.
 - API 사용자는 **서버의 특정 URI를 알지 못해도, 서버의 응답에 포함된 링크를 따라가면서 리소스를 탐색하고 작업 수행 가능.**
 
