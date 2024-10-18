@@ -32,4 +32,45 @@ Spring Validation을 위한 주요 어노테이션
 
 ![스크린샷 2024-10-17 181630](https://github.com/user-attachments/assets/496d44d7-345a-4b63-9695-1ba0dee9b01c)
 
+### DTO(Data Transfer Object)와 사용
+
+Spring Validaton은 주로 컨트롤러에서 사용자가 전송한 데이터를 받는 DTO 클래스에서 사용된다.
+
+```
+public class UserDTO {
+    @NotNull(message = "이름은 필수입니다.")
+    @Size(min = 2, max = 30, message = "이름은 2자 이상, 30자 이하여야 합니다.")
+    private String name;
+
+    @Email(message = "이메일 형식이 올바르지 않습니다.")
+    private String email;
+
+    @NotNull(message = "나이는 필수입니다.")
+    @Min(value = 18, message = "최소 나이는 18살이어야 합니다.")
+    private Integer age;
+
+    // Getters and Setters
+}
+```
+### Controller에서의 Validation 사용
+
+Spring MVC에서는 @Valid 또는 @Validated 어노테이션을 사용하여 컨트롤러 메서드 파라미터로 전달되는 객체의 유효성을 자동으로 검사할 수 있다.
+
+유효성 검사가 실패하면 BindingResult 객체에 오류가 저장된다.
+
+```
+@RestController
+public class UserController {
+
+    @PostMapping("/users")
+    public ResponseEntity<String> createUser(@Valid @RequestBody UserDTO userDTO, BindingResult result) {
+        if (result.hasErrors()) {
+            // 유효성 검증 실패 시 처리
+            return ResponseEntity.badRequest().body(result.getAllErrors().toString());
+        }
+        // 성공 시 처리
+        return ResponseEntity.ok("User is valid");
+    }
+}
+```
 
