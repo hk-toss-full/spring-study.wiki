@@ -1,3 +1,6 @@
+Spring Framework에서 사용자의 입력 데이터가 올바른지 검증하는 기능
+주로 Spring MVC와 함께 사용되며, 폼 데이터나 요청 데이터가 서버에서 처리되기 전에 유효성을 검사하여 잘못된 데이터가 서버로 전달되지 않도록 방지한다.
+
 ## 전체적인 흐름
 
 1. 클라이언트) 데이터 담아서 `@RequestBody`, `@RequestParam`, `@PathVariable` Annotation 이용 → API 호출
