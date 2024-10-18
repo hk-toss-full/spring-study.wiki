@@ -1,4 +1,4 @@
-Netflix DGS는 기존 GraphQL 프레임워크보다 다양한 기능과 개선된 프로그래밍 모델을 제공하여 개발자 경험을 향상.
+Netflix DGS는 기존 GraphQL 프레임워크보다 다양한 기능과 개선된 프로그래밍 모델을 제공.
 
 
 ### Netflix DGS의 주요 기능
